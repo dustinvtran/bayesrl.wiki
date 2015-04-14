@@ -1,4 +1,4 @@
-We follow the paradigm set forth in Sutton and Barto, Figure 3.1.
+We follow the paradigm set forth in [Sutton and Barto](http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html), Figure 3.1.
 ![](http://a.pomf.se/gdduaq.png)
 
 We let each of the four algorithms correspond to an agent class, and we implement a base class `Agent` which is a collection of objects and functions to be used for all other agents. Agents differ primarily in their `interact()` function, which determines the next action to perform given a state and reward from the environment.
