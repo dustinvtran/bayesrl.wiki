@@ -16,4 +16,4 @@ In order to reduce the most redundant code, we also could have used an additiona
 An `Environment` object is initialized at some state, with an arbitrarily defined state and action space. Actions are performed on an `Environment` object under the subroutine `perform_action()`, and the output is a new state and its reward.
 
 ## Trial/Plots
-As for trials, we implement a class `Trial` which contains all information for a single trial. It can run trials using any of the four agent classes we've implemented. We also add a `Plot` class which is a wrapper containing all `trial` objects and has a few plot subroutines.
+As for trials, we implement a class `Trial` which contains all information for running multiple trials, i.e., independent collections of episodes to learn and act upon. We also add a `Plot` class which is a wrapper containing all `Trial` objects; this is convenient for generating plots on collections of trials coming from possibly many different agents.
