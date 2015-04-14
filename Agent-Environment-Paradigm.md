@@ -11,7 +11,9 @@ The model-based algorithms R-MAX and Thompson sampling inherit from `ModelBasedA
 In order to reduce the most redundant code, we also could have used an additional class that inherits from `Agent` for TD method agents; this would be used by both `SARSAAgent` and `QLearningAgent`, as they differ only in their `value_table` assignment. However, the efficiency gain in such an abstraction is not worth the loss of readability in my opinion.
 
 ## Environment
-(We call them `tasks` in the code.)
+(also called `Task` in parts of the code)
+
+An `Environment` object is initialized at some state, with an arbitrarily defined state and action space. Actions are performed on an `Environment` object under the subroutine `perform_action()`, and the output is a new state and its reward.
 
 ## Trial/Plots
 As for trials, we implement a class `Trial` which contains all information for a single trial. It can run trials using any of the four agent classes we've implemented. We also add a `Plot` class which is a wrapper containing all `trial` objects and has a few plot subroutines.
