@@ -1,9 +1,10 @@
 We follow the paradigm set forth in [Sutton and Barto](http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html), Figure 3.1.
 ![](http://a.pomf.se/gdduaq.png)
+It suggests that RL agents need only output a suggested action after previous history and a given state and reward.
 
 We implement a base class `Agent` which is a collection of objects and functions to be used for all other agents. Agents differ primarily in their `interact()` function, which determines the next action to perform given a state and reward from the environment.
 
-The model-based algorithms R-MAX and Thompson sampling inherit from `ModelBasedAgent`, which is a class that itself inherits from `Agent`; `ModelBasedAgent` adds subroutines specific to model-based approaches such as value iteration. Overall our design makes the learning process explicit and straightforward. It suggests that RL agents need only output a suggested action after previous history and a given state and reward.
+The model-based algorithms R-MAX and Thompson sampling inherit from `ModelBasedAgent`, which is a class that itself inherits from `Agent`; `ModelBasedAgent` adds subroutines specific to model-based approaches such as value iteration. Overall our design makes the learning process explicit and straightforward.
 
 In order to reduce the most redundant code, we also could have used an additional class that inherits from `Agent` for TD method agents; this would be used by both `SARSAAgent` and `QLearningAgent`, as they differ only in their `value_table` assignment. However, I feel the efficiency gain in such an abstraction is not worth the loss of readability for this practical, as the two are quite simple algorithms anyway.
 
