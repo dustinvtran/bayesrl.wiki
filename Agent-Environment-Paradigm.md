@@ -8,7 +8,7 @@ We implement a base class `Agent` which is a collection of objects and functions
 
 The model-based algorithms R-MAX and Thompson sampling inherit from `ModelBasedAgent`, which is a class that itself inherits from `Agent`; `ModelBasedAgent` adds subroutines specific to model-based approaches such as value iteration.
 
-In order to reduce the most redundant code, we also could have used an additional class that inherits from `Agent` for TD method agents; this would be used by both `SARSAAgent` and `QLearningAgent`, as they differ only in their `value_table` assignment. However, I feel the efficiency gain in such an abstraction is not worth the loss of readability for this practical, as the two are quite simple algorithms anyway.
+In order to reduce the most redundant code, we also could have used an additional class that inherits from `Agent` for TD method agents; this would be used by both `SARSAAgent` and `QLearningAgent`, as they differ only in their `value_table` assignment. However, the efficiency gain in such an abstraction is not worth the loss of readability in my opinion.
 
 ## Environment
 (We call them `tasks` in the code.)
