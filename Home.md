@@ -1,1 +1,1 @@
-Welcome to the supermarket-rl wiki!
+Welcome to the wiki!
